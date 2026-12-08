@@ -1,3 +1,8 @@
-# Welcome to my digital garden
+# Mila's Thesis Notes 2026-2027
 
-Welcome to my collection of notes!
+Hiiii Chris :3
+
+This is the online space for my notes and mind maps for my thesis. It should be updated in real time so feel free to check out if I have updated it or made progress on my research at anytime! :3
+
+mind map here:
+[[persona 5 madness (online version).canvas]]
